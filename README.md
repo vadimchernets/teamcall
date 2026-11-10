@@ -121,9 +121,11 @@ show me, skipped, no answer.
 From the Poly A1 catalogue, by its link — no git and no account needed:
 
 ```
-/plugin marketplace add https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json
+/plugin marketplace add https://github.com/vadimchernets/poly-a1-plugins/releases/latest/download/marketplace.json
 /plugin install teamcall@poly-a1
 ```
+
+If that address does not answer, the same file is at `https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json`.
 
 Then say what you want: "we want to bring our five marketers onto Claude Code", "write the pilot charter", "what
 does Copilot Business already include", "send the team one short card a day in Telegram", "report on our pilot".
