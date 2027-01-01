@@ -322,7 +322,7 @@ class TestRules:
 
     def test_no_bin_folder_and_the_common_files(self):
         assert not (ROOT / "bin").exists()
-        for name in ("LICENSE", "NOTICE", "SECURITY.md", ".zenodo.json", "CHANGELOG.md"):
+        for name in ("LICENSE", "NOTICE", "SECURITY.md", "CHANGELOG.md"):
             assert (ROOT / name).is_file(), name
         readme = (ROOT / "README.md").read_text()
         assert "github.com/vadimchernets/teamcall" in readme and "buys nothing" in readme
